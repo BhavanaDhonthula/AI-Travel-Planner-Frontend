@@ -235,7 +235,7 @@ export default function Dashboard() {
                     <button
                       onClick={() => handleDeleteTrip(trip._id)}
                       title="Delete trip"
-                      className="absolute top-3 right-3  text-xs text-slate-400 hover:text-red-900 bg-slate-900  px-1 rounded-sm opacity-0 group-hover:opacity-100 transition"
+                      className="absolute top-3 right-3  text-xs text-white  hover:bg-red-900/40  hover:text-red-500  px-1 rounded-sm opacity-0 group-hover:opacity-100 transition"
                     >
                       ✕
                     </button>
@@ -466,7 +466,7 @@ export default function Dashboard() {
                           {item.category}
                         </span>
                       </div>
-                    ))   
+                    ))
                   ) : (
                     <p className="text-xs text-slate-500">
                       Generating weather checklists...
