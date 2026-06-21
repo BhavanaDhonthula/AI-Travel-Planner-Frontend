@@ -1,6 +1,6 @@
 const API_URL =
   import.meta.env.NEXT_PUBLIC_API_URL ||
-  "https://ai-travel-planner-backend-szft.onrender.com";
+  "https://ai-travel-planner-backend-zvk6.onrender.com";
 
 function getToken() {
   return localStorage.getItem("token");
